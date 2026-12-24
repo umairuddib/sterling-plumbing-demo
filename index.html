@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sterling Plumbing — Plumber & Heating | Demo Website</title>
+<meta name="description" content="Demo website for a plumber & heating business. Sample content — replace with your real services, prices and photos.">
+<style>
+*{box-sizing:border-box;margin:0}:root{--a:#e0b56a;--a2:#6ec1ff;--bg:#0a0e13}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:#f3efe8;line-height:1.6}
+.sans{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.demo-bar{background:linear-gradient(90deg,var(--a),#f0d9a8,var(--a));color:#111;text-align:center;font-family:system-ui,sans-serif;font-weight:700;font-size:.85rem;padding:.55rem 1rem}
+header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(8,8,10,.75);border-bottom:1px solid rgba(255,255,255,.08);z-index:10}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:1.4rem;padding:1rem 1.2rem}
+.logo{font-size:1.45rem;letter-spacing:.14em;color:#fff;text-decoration:none}.logo b{color:var(--a);font-weight:400}
+.nav nav{margin-left:auto;display:flex;gap:1.3rem;font-family:system-ui,sans-serif;font-size:.92rem}
+.nav a{color:#ddd6c9;text-decoration:none}.nav a:hover{color:var(--a)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--a),#f0d9a8);color:#141414!important;font-family:system-ui,sans-serif;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid var(--a);color:var(--a)!important}
+.hero{position:relative;text-align:center;padding:6.5rem 1.2rem 5rem;overflow:hidden;
+ background:radial-gradient(60% 50% at 50% 0%,color-mix(in srgb,var(--a2) 22%,transparent),transparent 70%),radial-gradient(50% 40% at 50% 110%,color-mix(in srgb,var(--a) 25%,transparent),transparent 70%)}
+.hero:before{content:"";position:absolute;inset:auto 10% 12% 10%;height:180px;border:2px solid color-mix(in srgb,var(--a2) 65%,transparent);border-radius:50%;transform:rotateX(62deg);filter:drop-shadow(0 0 18px var(--a2))}
+.kicker{letter-spacing:.45em;color:var(--a);font-family:system-ui,sans-serif;font-weight:800;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6.5vw,4.8rem);font-weight:400;line-height:1.08;margin:1.1rem auto;max-width:900px}
+h1 em{color:var(--a);font-style:normal}
+.hero p{max-width:680px;margin:0 auto 2.2rem;color:#cfc8ba;font-size:1.13rem;position:relative;z-index:1}
+.hero .row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+section{max-width:1180px;margin:auto;padding:4.5rem 1.2rem}
+h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:400}h2 em{color:var(--a);font-style:normal}
+.sub{color:#b7b0a1;margin:.6rem 0 2.4rem;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.3rem}
+.card,.pkg{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:1.6rem;padding:1.9rem;transition:.25s}
+.card:hover,.pkg:hover{transform:translateY(-5px);border-color:var(--a)}
+.card h3{font-size:1.35rem;font-weight:400;margin-bottom:.6rem}.card p{color:#c6bfb0}
+.pkg{text-align:center}.pkg.hot{border-color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}
+.pkg-name{letter-spacing:.3em;font-family:system-ui,sans-serif;font-weight:800;color:var(--a);font-size:.82rem}
+.price{font-size:2.7rem;margin:.7rem 0}.price span{font-size:.95rem;color:#b7b0a1}
+.pkg ul{list-style:none;padding:0;margin:0 0 1.6rem;color:#d8d2c4;font-family:system-ui,sans-serif;font-size:.95rem}
+.pkg li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.note{text-align:center;color:#b7b0a1;font-family:system-ui,sans-serif;font-size:.9rem;margin-top:1.4rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.tile{height:300px;border-radius:1.6rem;display:flex;align-items:flex-end;padding:1.4rem;border:1px solid rgba(255,255,255,.12)}
+.tile figcaption{font-size:1.25rem}.tile small{display:block;font-family:system-ui,sans-serif;font-size:.78rem;color:#d8d2c4;margin-top:.25rem}
+.t0{background:linear-gradient(160deg,color-mix(in srgb,var(--a) 55%,#000),#0c0c0e 75%)}
+.t1{background:linear-gradient(200deg,color-mix(in srgb,var(--a2) 50%,#000),#0c0c0e 75%)}
+.t2{background:linear-gradient(140deg,#2a2417,color-mix(in srgb,var(--a) 35%,#000) 80%)}
+.t3{background:linear-gradient(220deg,#141a20,color-mix(in srgb,var(--a2) 40%,#000) 85%)}
+.include{background:rgba(255,255,255,.035);border:1px solid color-mix(in srgb,var(--a) 45%,transparent);border-radius:2rem;padding:2.6rem}
+.include ul{columns:2;column-gap:3rem;padding-left:1.2rem;color:#ddd6c9}
+.include li{margin-bottom:.8rem;break-inside:avoid}
+form.book{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:2rem;padding:2.4rem}
+label{font-family:system-ui,sans-serif;font-size:.9rem;color:#d8d2c4;display:block}
+input,select,textarea{width:100%;margin-top:.4rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:1rem;padding:.9rem 1.1rem;color:#fff;font:inherit}
+select option{color:#111}.full{grid-column:1/-1}
+details{border:1px solid rgba(255,255,255,.1);border-radius:1.2rem;padding:1.2rem 1.5rem;margin-bottom:.9rem;background:rgba(255,255,255,.03)}
+summary{cursor:pointer;font-size:1.12rem}details p{color:#c6bfb0;margin-top:.6rem}
+footer{border-top:1px solid rgba(255,255,255,.09);padding:3rem 1.2rem;text-align:center;color:#a99f8d;font-family:system-ui,sans-serif;font-size:.92rem}
+footer .logo{display:block;margin-bottom:.8rem}
+@media(max-width:760px){.nav nav a:not(.btn){display:none}form.book{grid-template-columns:1fr}.include ul{columns:1}.hero{padding-top:4.5rem}}
+</style></head><body>
+<div class="demo-bar">DEMO WEBSITE — sample business, sample prices. Your real name, services, photos and prices replace everything here.</div>
+<header><div class="nav"><a class="logo" href="#">Sterling <b>Plumbing</b></a>
+<nav><a href="#services">Services</a><a href="#packages">Prices</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a class="btn" href="#book">Book now</a></nav></div></header>
+<div class="hero"><div class="kicker">PLUMBER & HEATING • DEMO</div>
+<h1>Plumbing done properly, <em>first time.</em></h1>
+<p>Premium plumbing and heating — emergency repairs, bathroom installations and boiler care with transparent pricing.</p>
+<div class="row"><a class="btn" href="#book">Book an appointment</a><a class="btn ghost" href="#packages">See sample prices</a></div></div>
+<section id="services"><h2>Our <em>services</em></h2><p class="sub">Sample service list — your real services, areas covered and specialities go here.</p><div class="grid"><article class="card"><h3>Emergency Repairs</h3><p>Fast response for leaks, bursts and blocked drains.</p></article><article class="card"><h3>Bathroom Installation</h3><p>Full bathroom fitting with a luxury finish.</p></article><article class="card"><h3>Boiler Service &amp; Repair</h3><p>Annual servicing and fault diagnosis by Gas Safe engineers.</p></article><article class="card"><h3>Leak Detection</h3><p>Non-invasive tracing that protects your floors and walls.</p></article><article class="card"><h3>Radiators &amp; Heating</h3><p>Power flushing, valves and smart thermostat setup.</p></article><article class="card"><h3>Tap &amp; Shower Upgrades</h3><p>Designer fixtures fitted cleanly, same visit where possible.</p></article></div></section>
+<section id="packages"><h2>Packages &amp; <em>sample prices</em></h2><p class="sub">Transparent pricing helps clients book with confidence. These figures are samples only.</p><div class="grid"><article class="pkg"><div class="pkg-name">Call-Out</div><div class="price">£85<span> fixed from</span></div><ul><li>Diagnosis included</li><li>No hidden fees</li><li>Same-day slots</li></ul><a class="btn ghost" href="#book">Book Call-Out</a></article><article class="pkg hot"><div class="pkg-name">Bathroom Refresh</div><div class="price">£1,450<span> from</span></div><ul><li>New suite fitted</li><li>Tiling &amp; sealing</li><li>5-year workmanship warranty</li></ul><a class="btn ghost" href="#book">Book Bathroom Refresh</a></article><article class="pkg"><div class="pkg-name">Care Plan</div><div class="price">£18<span> per month</span></div><ul><li>Annual boiler service</li><li>Priority emergency slots</li><li>10% off repairs</li></ul><a class="btn ghost" href="#book">Book Care Plan</a></article></div>
+<p class="note">Sample/demo pricing — final prices are set by the business owner.</p></section>
+<section id="gallery"><h2>The <em>gallery</em></h2><p class="sub">Real photos of your work build instant trust. These tiles show where they will sit.</p><div class="gallery"><figure class="tile t0"><figcaption>Bathroom finish<small>Sample image — your real photos go here</small></figcaption></figure><figure class="tile t1"><figcaption>Boiler install<small>Sample image — your real photos go here</small></figcaption></figure><figure class="tile t2"><figcaption>Designer taps<small>Sample image — your real photos go here</small></figcaption></figure><figure class="tile t3"><figcaption>Underfloor heating<small>Sample image — your real photos go here</small></figcaption></figure></div></section>
+<section><div class="include"><h2>What your website <em>should include</em></h2>
+<p class="sub">Every section on this demo exists for a reason. A complete business website needs:</p><ul><li>A clear hero with your service, area and one-tap booking button</li><li>Services with honest sample prices so clients self-qualify</li><li>Online booking / enquiry form that reaches your phone instantly</li><li>Real photo gallery of your work (replaces these sample tiles)</li><li>Reviews section linked to your Google profile — never fake reviews</li><li>FAQ answering price, area, timing and guarantee questions</li><li>Click-to-call and WhatsApp buttons on every screen</li><li>Local SEO: service + area pages so Google finds you first</li><li>Fast mobile design — most clients book from their phone</li></ul></div></section>
+<section id="book"><h2>Book / <em>enquire</em></h2><p class="sub">Demo form — on your live site every enquiry lands in your inbox and phone instantly.</p>
+<form class="book" onsubmit="event.preventDefault();this.innerHTML='<p class=full style=text-align:center;font-size:1.2rem>Thank you — this is a demo form. On your live website this enquiry would reach the business instantly.</p>'">
+<label>Your name<input required name="name" placeholder="Full name"></label>
+<label>Phone<input required name="phone" type="tel" placeholder="07xxx xxxxxx"></label>
+<label>Email<input name="email" type="email" placeholder="you@email.com"></label>
+<label>Service<select name="service"><option>Emergency Repairs</option><option>Bathroom Installation</option><option>Boiler Service &amp; Repair</option><option>Leak Detection</option><option>Radiators &amp; Heating</option><option>Tap &amp; Shower Upgrades</option></select></label>
+<label>Preferred date<input name="date" type="date"></label>
+<label>Area / postcode<input name="area" placeholder="e.g. SW1A"></label>
+<label class="full">Tell us what you need<textarea name="message" rows="4" placeholder="Details, sizes, timing..."></textarea></label>
+<div class="full"><button class="btn" type="submit">Send enquiry</button></div></form></section>
+<section id="faq"><h2>Common <em>questions</em></h2><p class="sub">Answering these on the page saves you phone calls and wins bookings.</p><details><summary>Are you Gas Safe registered?</summary><p>All heating work is carried out by Gas Safe registered engineers.</p></details><details><summary>Do you charge for quotes?</summary><p>Quotations for planned work are free and fixed before we start.</p></details><details><summary>How fast can you attend an emergency?</summary><p>We aim for same-day attendance across our service area.</p></details></section>
+<section id="contact" style="text-align:center"><h2>Contact <em>Sterling Plumbing</em></h2>
+<p class="sub" style="margin-inline:auto">Sample contact details — your real phone, WhatsApp, email and service area go here.</p>
+<div class="row" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+<a class="btn" href="#book">Book online</a><a class="btn ghost" href="#book">Call: 020 0000 0000 (sample)</a></div></section>
+<footer><span class="logo">Sterling Plumbing</span>Plumber & Heating • Demo website with sample content • No real business, reviews or sales are shown.</footer>
+</body></html>
